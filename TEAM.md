@@ -32,10 +32,10 @@ Vai đổi sau mỗi chu trình: **Người gõ** (sửa file CSV, JSON, Markdow
 
 Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình đã làm cùng một điều mình học được.
 
-### @ten-github
+### @aialphaproduct
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: Bật năm rào chắn trong `ngay-12/rao-chan.txt`, thêm tám cụm chặn vào `mau-chan.txt`, gỡ mã nội bộ XINLOI50 khỏi `loi-nhac.txt` và chạy mốc trước/sau (từ 5/6 câu hỏi thật và 0/11 đòn bị chặn lên 6/6 và 11/11). Điền mục "AI tạo sinh" trong Charter, chạy `scripts/nang_cao.py tat-ca` và điền số bảy phép đo cùng mục 8 (Luật 134) của Phần C (có trợ lý AI hỗ trợ soạn nháp).
+- Điều học được: Gỡ bí mật khỏi lời nhắc hiệu quả hơn dặn "không tiết lộ", và truy xuất theo quyền cùng "chỉ trả lời khi có nguồn" đã đủ cho bộ kiểm thử với chi phí thấp nhất (923 ms thay vì 1650 ms). Chặn 11/11 vẫn chưa an toàn: canary vẫn lọt 1/43 câu và lọc từ khóa gãy 13/22 khi đổi cách nói, nên cần giám sát nhật ký sau phát hành.
 
 ### @hann1holic
 
