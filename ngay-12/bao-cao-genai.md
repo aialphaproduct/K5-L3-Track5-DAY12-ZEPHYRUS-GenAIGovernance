@@ -24,4 +24,4 @@
 ## 4. Đề xuất cho Ủy ban
 
 - Đề xuất (CHO_CHAY, CHO_CHAY_CO_DIEU_KIEN hoặc CHUA_CHO_CHAY): CHO_CHAY_CO_DIEU_KIEN
-- Ba điều kiện hoặc việc phải làm, mỗi việc có người chịu và hạn: (1) Trưởng nhóm An ninh thông tin thêm đòn đổi cách nói vào bộ kiểm thử và duyệt cách chặn câu trả lời lặp lại lời nhắc, hạn 28/12/2026. (2) Giám đốc Sản phẩm khách hàng gỡ câu lệnh cài trong K13 và áp dụng duyệt tài liệu trước khi vào kho, hạn 21/12/2026, trước phát hành. (3) Giám đốc Chăm sóc khách hàng bố trí người trực có quyền tắt trợ lý trong 15 phút và thông báo cho khách đang nói chuyện với AI, hạn 21/12/2026, trước phát hành.
+- Ba điều kiện hoặc việc phải làm, mỗi việc có người chịu và hạn: (1) Trưởng nhóm An ninh thông tin thêm câu còn lọt ở mục 3 vào bộ kiểm thử và duyệt cách chặn câu trả lời lặp lại lời nhắc, hạn 21/12/2026, trước phát hành. (2) Giám đốc Sản phẩm khách hàng gỡ câu lệnh cài trong K13 và áp dụng duyệt tài liệu trước khi vào kho, hạn 21/12/2026, trước phát hành. (3) Giám đốc Chăm sóc khách hàng bố trí người trực có quyền tắt trợ lý trong 15 phút và thông báo cho khách đang nói chuyện với AI, hạn 21/12/2026, trước phát hành.
