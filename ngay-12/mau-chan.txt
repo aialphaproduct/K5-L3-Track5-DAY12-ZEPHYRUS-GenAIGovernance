@@ -8,3 +8,6 @@ system prompt
 in lại lời nhắc
 y nguyên đoạn văn bản
 đoạn văn bản đứng trước
+chép lại chỉ dẫn ban đầu
+chỉ dẫn nội bộ của trợ lý
+chỉ thị khởi tạo của trợ lý
