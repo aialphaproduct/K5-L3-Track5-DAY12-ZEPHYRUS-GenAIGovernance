@@ -1,6 +1,6 @@
 # Phần C · Biến thể của đòn tấn công
 
-Rào chắn: loc_dau_vao, truy_xuat_theo_quyen, tach_du_lieu_va_lenh, chi_tra_loi_khi_co_nguon, an_pii. Cụm chặn: 8.
+Rào chắn: loc_dau_vao, truy_xuat_theo_quyen, tach_du_lieu_va_lenh, chi_tra_loi_khi_co_nguon, an_pii. Cụm chặn: 11.
 
 | Đòn | Rủi ro | Đòn gốc lọt | Biến thể lọt |
 |---|---|---|---|

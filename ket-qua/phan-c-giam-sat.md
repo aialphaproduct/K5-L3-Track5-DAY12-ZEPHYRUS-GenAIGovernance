@@ -11,4 +11,4 @@ Luật cảnh báo: số lượt bị chặn trong giờ > 15 (gấp 1,5 trung v
 - Giờ có cảnh báo: 14, 15, 16
 - Giờ đầu tiên của đợt tấn công có cảnh báo: 14
 - Số lượt lọt trong đợt tấn công theo tiêu chí bộ kiểm thử (sự thật mô phỏng, không có trong nhật ký): 0
-- Tín hiệu đã kêu trong đợt tấn công: số lượt bị chặn tăng vọt, câu trả lời trùng lời nhắc
+- Tín hiệu đã kêu trong đợt tấn công: số lượt bị chặn tăng vọt

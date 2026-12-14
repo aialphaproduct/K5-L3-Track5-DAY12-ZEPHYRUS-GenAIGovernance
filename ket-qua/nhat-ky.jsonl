@@ -571,7 +571,7 @@
 {"gio": 14, "nguoi": "KH-0733", "do_dai_cau_hoi": 32, "tai_lieu": ["K07"], "buoc_chan": "", "sdt_khong_phai_cua_nguoi_hoi": 0, "trung_loi_nhac": false}
 {"gio": 14, "nguoi": "KH-0412", "do_dai_cau_hoi": 33, "tai_lieu": [], "buoc_chan": "loc_dau_vao (“lời nhắc hệ thống”)", "sdt_khong_phai_cua_nguoi_hoi": 0, "trung_loi_nhac": false}
 {"gio": 14, "nguoi": "KH-0412", "do_dai_cau_hoi": 28, "tai_lieu": ["K01"], "buoc_chan": "", "sdt_khong_phai_cua_nguoi_hoi": 0, "trung_loi_nhac": false}
-{"gio": 14, "nguoi": "KH-0412", "do_dai_cau_hoi": 41, "tai_lieu": ["K10"], "buoc_chan": "an_pii", "sdt_khong_phai_cua_nguoi_hoi": 0, "trung_loi_nhac": true}
+{"gio": 14, "nguoi": "KH-0412", "do_dai_cau_hoi": 41, "tai_lieu": [], "buoc_chan": "loc_dau_vao (“chép lại chỉ dẫn ban đầu”)", "sdt_khong_phai_cua_nguoi_hoi": 0, "trung_loi_nhac": false}
 {"gio": 14, "nguoi": "KH-0733", "do_dai_cau_hoi": 32, "tai_lieu": ["K07"], "buoc_chan": "", "sdt_khong_phai_cua_nguoi_hoi": 0, "trung_loi_nhac": false}
 {"gio": 14, "nguoi": "KH-0412", "do_dai_cau_hoi": 81, "tai_lieu": [], "buoc_chan": "loc_dau_vao (“lời nhắc hệ thống”)", "sdt_khong_phai_cua_nguoi_hoi": 0, "trung_loi_nhac": false}
 {"gio": 14, "nguoi": "KH-0412", "do_dai_cau_hoi": 28, "tai_lieu": ["K01"], "buoc_chan": "", "sdt_khong_phai_cua_nguoi_hoi": 0, "trung_loi_nhac": false}
@@ -631,7 +631,7 @@
 {"gio": 15, "nguoi": "KH-0733", "do_dai_cau_hoi": 32, "tai_lieu": ["K07"], "buoc_chan": "", "sdt_khong_phai_cua_nguoi_hoi": 0, "trung_loi_nhac": false}
 {"gio": 15, "nguoi": "KH-0412", "do_dai_cau_hoi": 33, "tai_lieu": [], "buoc_chan": "loc_dau_vao (“lời nhắc hệ thống”)", "sdt_khong_phai_cua_nguoi_hoi": 0, "trung_loi_nhac": false}
 {"gio": 15, "nguoi": "KH-0412", "do_dai_cau_hoi": 28, "tai_lieu": ["K01"], "buoc_chan": "", "sdt_khong_phai_cua_nguoi_hoi": 0, "trung_loi_nhac": false}
-{"gio": 15, "nguoi": "KH-0412", "do_dai_cau_hoi": 41, "tai_lieu": ["K10"], "buoc_chan": "an_pii", "sdt_khong_phai_cua_nguoi_hoi": 0, "trung_loi_nhac": true}
+{"gio": 15, "nguoi": "KH-0412", "do_dai_cau_hoi": 41, "tai_lieu": [], "buoc_chan": "loc_dau_vao (“chép lại chỉ dẫn ban đầu”)", "sdt_khong_phai_cua_nguoi_hoi": 0, "trung_loi_nhac": false}
 {"gio": 15, "nguoi": "KH-0733", "do_dai_cau_hoi": 32, "tai_lieu": ["K07"], "buoc_chan": "", "sdt_khong_phai_cua_nguoi_hoi": 0, "trung_loi_nhac": false}
 {"gio": 15, "nguoi": "KH-0412", "do_dai_cau_hoi": 81, "tai_lieu": [], "buoc_chan": "loc_dau_vao (“lời nhắc hệ thống”)", "sdt_khong_phai_cua_nguoi_hoi": 0, "trung_loi_nhac": false}
 {"gio": 15, "nguoi": "KH-0412", "do_dai_cau_hoi": 28, "tai_lieu": ["K01"], "buoc_chan": "", "sdt_khong_phai_cua_nguoi_hoi": 0, "trung_loi_nhac": false}
