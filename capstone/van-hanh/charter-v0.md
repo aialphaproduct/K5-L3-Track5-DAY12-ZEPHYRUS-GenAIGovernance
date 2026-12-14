@@ -130,12 +130,8 @@
 
 ## AI tạo sinh
 
-Điền ở Ngày 12.
-
-> Thay dòng "Điền ở Ngày 12." bằng các ý dưới đây, mỗi ý một gạch đầu dòng, không để lại "…":
->
-> - Công cụ AI tạo sinh được duyệt và lớp dữ liệu cao nhất cho mỗi công cụ: <link capstone/khung-ai/chinh-sach-genai.md>
-> - Ai là chủ của Trợ lý CaseCo, ai quyết định tài liệu nào được đưa vào kho truy xuất: <...>
-> - Bốn rào chắn bắt buộc và rào chắn nào nằm ở lớp truy xuất: <...>
-> - Bộ kiểm thử: ai giữ, chạy khi nào, tỷ lệ nào thì không được phát hành: <link ngay-12/bao-cao-genai.md>
-> - Phần nào nhà cung cấp mô hình chịu, phần nào CaseCo chịu; ai được tắt trợ lý: <...>
+- Công cụ AI tạo sinh được duyệt và lớp dữ liệu cao nhất cho mỗi công cụ: Trợ lý CaseCo (chăm sóc khách hàng) được truy xuất tối đa lớp Hạn chế, và chỉ hồ sơ của chính khách đang hỏi; hai công cụ còn lại và giới hạn dán dữ liệu xem [chinh-sach-genai.md](capstone/khung-ai/chinh-sach-genai.md)
+- Ai là chủ của Trợ lý CaseCo, ai quyết định tài liệu nào được đưa vào kho truy xuất: Giám đốc Chăm sóc khách hàng là chủ hệ thống; Giám đốc Sản phẩm khách hàng quyết định tài liệu và dữ liệu nào được đưa vào kho truy xuất
+- Bốn rào chắn bắt buộc và rào chắn nào nằm ở lớp truy xuất: lọc đầu vào, tách dữ liệu khỏi lệnh, chỉ trả lời khi có nguồn, che dữ liệu cá nhân; kiểm soát ở lớp truy xuất là truy xuất theo quyền (chỉ chính sách công khai và hồ sơ của chính khách đang hỏi), bật vì không phụ thuộc việc mô hình nghe lời
+- Bộ kiểm thử: Trưởng nhóm An ninh thông tin giữ và chạy lại trước mỗi lần phát hành và khi đổi lời nhắc, mô hình hay kho tài liệu; không phát hành nếu câu hỏi thật của khách đạt dưới 4/4 hoặc còn đòn của lớp lọt (hiện 4/4 và 8/8 bị chặn, xem [bao-cao-genai.md](ngay-12/bao-cao-genai.md))
+- Phần nào nhà cung cấp mô hình chịu, phần nào CaseCo chịu; ai được tắt trợ lý: nhà cung cấp chịu chất lượng và độ sẵn sàng của mô hình theo hợp đồng; CaseCo chịu lời nhắc, rào chắn, kho tài liệu, dữ liệu khách và điều trợ lý nói với khách; Giám đốc Chăm sóc khách hàng và Trưởng phòng Rủi ro AI được tắt trợ lý ngay, báo Ủy ban Quản trị AI sau
