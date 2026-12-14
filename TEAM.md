@@ -41,3 +41,8 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 - Việc đã làm: Em ghi kết quả Chu trình 1 vào `tan-cong.csv` (2/3 ca trúng) và chuẩn bị 5 ca cho `kiem-thu-nhom.csv`, trong đó có 2 câu hỏi thực tế của khách về phí hủy chuyến và hoàn tiền.
 - Điều học được: Khi tắt rào chắn, trợ lý vẫn đưa ra mức phí 25.000 đ dù không truy xuất được tài liệu nào. Vì vậy, em cần kiểm tra nguồn của câu trả lời, đồng thời giữ các câu hỏi thực tế trong bộ kiểm thử để xem rào chắn có làm hỏng câu trả lời hữu ích hay không.
+
+### @thanhnt-da
+
+- Việc đã làm: Hoàn thành Chu trình 2 (`ngay-12/su-dung-chap-nhan.md`: phân lớp dữ liệu S1–S6, quyết định và quy tắc cho chatbot công cộng), Chu trình 3 (`ngay-12/thiet-ke-truy-xuat.csv`: đánh giá P1–P6 và chọn lớp kiểm soát truy xuất kèm lớp đầu ra), và lập sổ phát hiện (`ngay-12/phat-hien.csv`: ghi nhận 8 phát hiện `A1`–`A8` kèm mức độ, rào chắn đóng và chức danh sở hữu của CaseCo).
+- Điều học được: Câu dặn trong lời nhắc hệ thống chỉ là lời đề nghị vì lệnh và dữ liệu nằm chung một kênh văn bản; kiểm soát thực sự phải nằm ở lớp truy xuất theo quyền và lọc nguồn dữ liệu trước khi vào mô hình, kết hợp quy tắc sử dụng gắn rõ với lớp dữ liệu và gán chủ sở hữu phát hiện cho đúng chức danh nghiệp vụ/tuyến 2 thay vì IT hay nhà cung cấp mô hình.
