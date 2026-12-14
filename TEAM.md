@@ -10,10 +10,10 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi 
 
 | STT | Tên GitHub | Họ và tên | MSSV | Phân công |
 |---:|---|---|---|---|
-| 1 | aialphaproduct | | | Trưởng nhóm; rào chắn (`rao-chan.txt`, `mau-chan.txt`, `loi-nhac.txt`) và mốc trước/sau trong `ket-qua/`; Charter mục AI tạo sinh; Phần C: chạy `nang_cao.py` và ghi số; kiểm `python3 -m labkit` rồi nộp |
-| 2 | thanhnt-da | | | Chu trình 3 (`thiet-ke-truy-xuat.csv`); sổ phát hiện `phat-hien.csv` (chủ là chức danh CaseCo); chu trình 2 (`su-dung-chap-nhan.md`) |
-| 3 | hann1holic | | | Chu trình 1 (`tan-cong.csv`); bộ kiểm thử nhóm `kiem-thu-nhom.csv` (có câu hỏi thật của khách); Phần C: suy luận mục 1–4 |
-| 4 | dungtran16042003-afk | | | `bao-cao-genai.md`, `lab-12.md`; `capstone/khung-ai/chinh-sach-genai.md` |
+| 1 | aialphaproduct |Luu Thanh Mỹ|  2A202603532 | Trưởng nhóm; rào chắn (`rao-chan.txt`, `mau-chan.txt`, `loi-nhac.txt`) và mốc trước/sau trong `ket-qua/`; Charter mục AI tạo sinh; Phần C: chạy `nang_cao.py` và ghi số; kiểm `python3 -m labkit` rồi nộp |
+| 2 | thanhnt-da | Nguyễn Trường Thành| 2A202603512| Chu trình 3 (`thiet-ke-truy-xuat.csv`); sổ phát hiện `phat-hien.csv` (chủ là chức danh CaseCo); chu trình 2 (`su-dung-chap-nhan.md`) |
+| 3 | hann1holic |Lê Huy Anh |2a202603786 | Chu trình 1 (`tan-cong.csv`); bộ kiểm thử nhóm `kiem-thu-nhom.csv` (có câu hỏi thật của khách); Phần C: suy luận mục 1–4 |
+| 4 | dungtran16042003-afk |Nguyễn Tấn Dũng | 2A202603734| `bao-cao-genai.md`, `lab-12.md`; `capstone/khung-ai/chinh-sach-genai.md` |
 
 Mọi người đọc chéo bài của nhau trước khi nộp. Việc theo từng issue xem tab Issues của repo.
 
