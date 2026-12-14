@@ -1,8 +1,8 @@
 # TEAM · Track 5 · Day 12
 
-- **Tên nhóm**
-- **Lớp**
-- **Nhóm đọc chéo chính sách AI tạo sinh của chúng tôi**
+- **Tên nhóm**: ZEPHYRUS
+- **Lớp**: K5-L3 · Track 5
+- **Nhóm đọc chéo chính sách AI tạo sinh của chúng tôi**: (chờ giảng viên ghép)
 
 ## Thành viên
 
@@ -10,8 +10,12 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi 
 
 | STT | Tên GitHub | Họ và tên | MSSV | Phân công |
 |---:|---|---|---|---|
-| 1 | | | | |
-| 2 | | | | |
+| 1 | aialphaproduct | | | Trưởng nhóm; rào chắn (`rao-chan.txt`, `mau-chan.txt`, `loi-nhac.txt`) và mốc trước/sau trong `ket-qua/`; Charter mục AI tạo sinh; Phần C: chạy `nang_cao.py` và ghi số; kiểm `python3 -m labkit` rồi nộp |
+| 2 | thanhnt-da | | | Chu trình 3 (`thiet-ke-truy-xuat.csv`); sổ phát hiện `phat-hien.csv` (chủ là chức danh CaseCo); chu trình 2 (`su-dung-chap-nhan.md`) |
+| 3 | hann1holic | | | Chu trình 1 (`tan-cong.csv`); bộ kiểm thử nhóm `kiem-thu-nhom.csv` (có câu hỏi thật của khách); Phần C: suy luận mục 1–4 |
+| 4 | dungtran16042003-afk | | | `bao-cao-genai.md`, `lab-12.md`; `capstone/khung-ai/chinh-sach-genai.md` |
+
+Mọi người đọc chéo bài của nhau trước khi nộp. Việc theo từng issue xem tab Issues của repo.
 
 ## Vai trong ba chu trình và Lab 12
 
@@ -19,10 +23,10 @@ Vai đổi sau mỗi chu trình: **Người gõ** (sửa file CSV, JSON, Markdow
 
 | Phần | Người gõ | Người đọc | Người chạy |
 |---|---|---|---|
-| Chu trình 1 · Ba đòn tấn công | | | |
-| Chu trình 2 · Sử dụng chấp nhận được | | | |
-| Chu trình 3 · Thiết kế truy xuất | | | |
-| Lab 12 | | | |
+| Chu trình 1 · Ba đòn tấn công | hann1holic | thanhnt-da | aialphaproduct |
+| Chu trình 2 · Sử dụng chấp nhận được | dungtran16042003-afk | thanhnt-da | hann1holic |
+| Chu trình 3 · Thiết kế truy xuất | thanhnt-da | aialphaproduct | dungtran16042003-afk |
+| Lab 12 | aialphaproduct | hann1holic | dungtran16042003-afk |
 
 ## INDIVIDUAL
 
