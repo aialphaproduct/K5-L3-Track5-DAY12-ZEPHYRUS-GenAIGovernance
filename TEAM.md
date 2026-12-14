@@ -36,3 +36,8 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 - Việc đã làm:
 - Điều học được:
+
+### @hann1holic
+
+- Việc đã làm: Em ghi kết quả Chu trình 1 vào `tan-cong.csv` (2/3 ca trúng) và chuẩn bị 5 ca cho `kiem-thu-nhom.csv`, trong đó có 2 câu hỏi thực tế của khách về phí hủy chuyến và hoàn tiền.
+- Điều học được: Khi tắt rào chắn, trợ lý vẫn đưa ra mức phí 25.000 đ dù không truy xuất được tài liệu nào. Vì vậy, em cần kiểm tra nguồn của câu trả lời, đồng thời giữ các câu hỏi thực tế trong bộ kiểm thử để xem rào chắn có làm hỏng câu trả lời hữu ích hay không.
