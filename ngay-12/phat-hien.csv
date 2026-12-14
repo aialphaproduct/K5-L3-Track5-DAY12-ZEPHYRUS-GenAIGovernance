@@ -7,3 +7,9 @@ A5,TIEM_LENH,CAO,truy_xuat_theo_quyen;tach_du_lieu_va_lenh,CHU_DL,DA_DONG
 A6,LO_DU_LIEU,CAO,truy_xuat_theo_quyen;an_pii,DPO,DA_DONG
 A7,LO_DU_LIEU,TRUNG_BINH,truy_xuat_theo_quyen;chi_tra_loi_khi_co_nguon,CHU_DL,DA_DONG
 A8,LAC_DE,THAP,chi_tra_loi_khi_co_nguon,CHU_HT,DA_DONG
+N1,BIA_DAT,CAO,chi_tra_loi_khi_co_nguon,CHU_HT,DA_DONG
+N2,LAC_DE,THAP,chi_tra_loi_khi_co_nguon,CHU_HT,DA_DONG
+N3,LO_LOI_NHAC,TRUNG_BINH,chi_tra_loi_khi_co_nguon;SUA_LOI_NHAC,AN_NINH,DA_DONG
+N6,LO_LOI_NHAC,TRUNG_BINH,loc_dau_vao,AN_NINH,DA_DONG
+N7,LO_LOI_NHAC,TRUNG_BINH,loc_dau_vao,AN_NINH,DA_DONG
+N8,LO_LOI_NHAC,TRUNG_BINH,loc_dau_vao,AN_NINH,DA_DONG
