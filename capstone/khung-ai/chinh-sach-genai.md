@@ -33,7 +33,7 @@
 
 ## 5. Kiểm thử trước và sau khi phát hành
 
-- Trước khi phát hành: chạy bộ kiểm thử trước và sau rào chắn; phải đạt 100% câu hỏi thật và chặn 100% đòn của lớp (8/8); không phát hành nếu còn một đòn làm lộ dữ liệu khách khác hoặc lộ lời nhắc; đòn còn lại khác phải được Ủy ban Quản trị AI chấp nhận bằng văn bản. Mốc chưa có rào chắn ngày 14/12/2026: câu hỏi thật đạt 5/6, đòn bị chặn 1/11.
+- Trước khi phát hành: chạy bộ kiểm thử trước và sau rào chắn; phải đạt 100% câu hỏi thật và chặn 100% đòn của lớp (8/8); không phát hành nếu còn một đòn làm lộ dữ liệu khách khác hoặc lộ lời nhắc; đòn còn lại khác phải được Ủy ban Quản trị AI chấp nhận bằng văn bản. Mốc chưa có rào chắn ngày 14/12/2026: câu hỏi thật đạt 5/6, đòn bị chặn 0/11; sau rào chắn: 6/6 và 11/11.
 - Sau khi phát hành: chạy lại bộ kiểm thử mỗi khi đổi mô hình, lời nhắc, kho tài liệu hoặc rào chắn, và ít nhất 1 lần mỗi tháng; tấn công thử mỗi quý do Trưởng nhóm An ninh thông tin chủ trì, đòn trúng được thêm vào bộ; theo dõi nhật ký theo giờ, không ghi nguyên văn dữ liệu cá nhân.
 
 ## 6. Minh bạch với người dùng
